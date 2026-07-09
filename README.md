@@ -4,6 +4,14 @@ An AI-powered Resume Analyzer built using **HTML, CSS, JavaScript, and Google Ge
 
 ---
 
+## 🤖 Demo :
+
+```bash
+https://codertheashish.github.io/AI-Resume-Analyzer/
+```
+
+---
+
 ## ✨ Features
 
 - 📄 Upload Resume (PDF or Image)
