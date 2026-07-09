@@ -26,5 +26,5 @@
 
 const APP_CONFIG = {
   GEMINI_API_KEY: "AQ.Ab8RN6LDHcVz8qcF7pl1iZt7txUk9l64Y0KP73vcM46l5DXS8g",
-  GEMINI_MODEL: "gemini-2.5-flash"
+  GEMINI_MODEL: "gemini-2.0-flash"
 };
